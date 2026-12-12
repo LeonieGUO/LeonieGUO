@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @LeonieGUO
-- 👀 I’m interested in Tangut Xia and Inner Aisa.
-- 🌱 I’m currently learning History as an undergraduate student at Nanjing University.
-- 💞️ I’m looking to collaborate on how to type well via obsidiant and Typst.
-- 📫 How to reach me :xiajieguo2004@gmail.com
-- 😄 Pronouns: She/Her
-- ⚡ Fun fact: I love 古文字學～
+### Hi, I'm Xiajie 👋
+
+I am a philologist, linguist, and graduate researcher in **Indian and Tibetan Studies** with a background in History. My work centers on close textual criticism, historical linguistics, and comparative philology across **Classical Tibetan**, **Classical Sanskrit**, **Tangut**, and **Manchu**—spanning Buddhist philosophical treatises, biographical literature, and multilingual historical archives.
+
+On GitHub, I experiment with digital philology workflows, **Leipzig-glossed** interlinear corpora, Obsidian/Markdown knowledge bases, and structured tools for classical text analysis. 
+
+Beyond Indo-Tibetan and Trans-Himalayan studies, I am an enthusiast of **Old Chinese graphemics** and **traditional Chinese astronomy**.
 
 <!---
 LeonieGUO/LeonieGUO is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
