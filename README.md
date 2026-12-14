@@ -2,7 +2,7 @@
 
 I am an M.A. student in Indology and Tibetology at the **Universität Hamburg**, holding a B.A. from the Center for Chinese Ethnic Minorities and Frontier Studies, School of History at **Nanjing University**.
 
-My research centers on close textual criticism, historical linguistics, and comparative philology, with a primary focus on **Tangut Esoteric Buddhist texts from Khara-Khoto**. More broadly, I work across **Classical Tibetan, Classical Sanskrit, Tangut Buddhist philosophical treatises, biographical literature, and multilingual historical archives.
+My research centers on close textual criticism, historical linguistics, and comparative philology, with a primary focus on **Tangut Esoteric Buddhist texts from Khara-Khoto**. More broadly, I work across Classical Tibetan, Classical Sanskrit, Tangut Buddhist philosophical treatises, biographical literature, and multilingual historical archives.
 
 **On GitHub, I experiment with:**
 - Digital philology workflows and structured tools for classical text analysis
