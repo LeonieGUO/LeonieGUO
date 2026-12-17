@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img alt="Xiajie Guo — Indology, Tibetology & Tangut Philology" src="assets/hero-dark.svg" width="100%" />
+    <img alt="郭夏婕 Xiajie Guo — Indology, Tibetology & Tangut Philology" src="assets/hero-dark.svg" width="100%" />
   </picture>
 </p>
 
