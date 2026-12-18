@@ -67,7 +67,7 @@ My research centers on close textual criticism and philology, with a primary foc
 
 <p align="center">
   <sub>
-    <a href="https://leonieguo.github.io/vyutpatti/"><strong>Live Web App</strong></a> (Lexicon &amp; CHIMERA Pronunciation · Online IME · Font Converter V1.5.1 · Juyongguan Parallels · 2024 Catalog)<br />
+    <a href="https://leonieguo.github.io/vyutpatti/"><strong>Live Web App</strong></a> (Reader Demo Ma 2025 · Lexicon &amp; CHIMERA Pronunciation · Online IME · Font Converter V1.5.1 · Juyongguan Parallels · 2024 Catalog)<br />
     <a href="https://github.com/LeonieGUO/vyutpatti">Repository</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25386035">DOI 10.5281/zenodo.25386035</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti/releases/tag/dict-data-v1">Dictionary Pack (dict-data-v1)</a> &nbsp;·&nbsp; Obsidian · Ivory · Sepia Themes
   </sub>
 </p>
