@@ -68,5 +68,5 @@ My research centers on close textual criticism and philology, with a primary foc
 <br />
 
 <p align="center">
-  <sub>Hamburg, Germany &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti">Vyutpatti</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO?tab=repositories">Repositories</a></sub>
+  <sub>Hamburg, Germany &nbsp;·&nbsp; <a href="mailto:xiajie.guo@studium.uni-hamburg.de">xiajie.guo@studium.uni-hamburg.de</a> &nbsp;·&nbsp; <a href="https://leonieguo.github.io/vyutpatti/">Vyutpatti</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO?tab=repositories">Repositories</a></sub>
 </p>
