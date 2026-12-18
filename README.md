@@ -38,10 +38,10 @@ My research centers on close textual criticism and philology, with a primary foc
     <td width="50%" valign="top">
       <h3>Digital Philology</h3>
       <ul>
-        <li><strong>Classical Text Workflows</strong> — Structured tools &amp; mixed-script OCR pipelines for archival scholarship</li>
-        <li><strong>Interlinear Corpora</strong> — Token-aligned, <em>Leipzig Glossing Rules</em> annotated corpora</li>
-        <li><strong>Editorial Conventions</strong> — <em>Hamburg Manual of Style for Tibetology (HMST)</em> aligned tooling</li>
-        <li><strong>Knowledge Architecture</strong> — Obsidian / Markdown knowledge bases for philological research</li>
+        <li><strong>Classical Text Workflows</strong> — Multilingual philological reading, mixed-script OCR, auto-aligned tables &amp; PPT/PDF layout tooling</li>
+        <li><strong>Interlinear Corpora &amp; Syntax</strong> — Token-aligned <em>Leipzig Glossing Rules</em> corpora, Universal Dependencies &amp; CHIMERA reconstructed Tangut phonology</li>
+        <li><strong>Editorial Conventions</strong> — <em>Hamburg Manual of Style for Tibetology (HMST 2026)</em> aligned transliteration &amp; citation tooling</li>
+        <li><strong>Knowledge Architecture</strong> — NotebookLM-style philological knowledge bases, Tangut IME/font conversion &amp; 2024 Khara-Khoto catalog</li>
       </ul>
     </td>
   </tr>
@@ -60,9 +60,16 @@ My research centers on close textual criticism and philology, with a primary foc
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/vyutpatti-card-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/vyutpatti-card-light.svg" />
-      <img alt="Vyutpatti — Bilingual Academic Reader & Philological Workbench" src="assets/vyutpatti-card-dark.svg" width="100%" />
+      <img alt="Vyutpatti — Multilingual Philological Reading &amp; NotebookLM-Style Knowledge Base for Tangut Buddhist Studies and Linguistics" src="assets/vyutpatti-card-dark.svg" width="100%" />
     </picture>
   </a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://leonieguo.github.io/vyutpatti/"><strong>Live Web App</strong></a> (Lexicon &amp; CHIMERA Pronunciation · Online IME · Font Converter V1.5.1 · Juyongguan Parallels · 2024 Catalog)<br />
+    <a href="https://github.com/LeonieGUO/vyutpatti">Repository</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25386035">DOI 10.5281/zenodo.25386035</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti/releases/tag/dict-data-v1">Dictionary Pack (dict-data-v1)</a> &nbsp;·&nbsp; Obsidian · Ivory · Sepia Themes
+  </sub>
 </p>
 
 <br />
