@@ -10,6 +10,10 @@
   <sub><em>Man treibt Philosophie, weil man es will. &nbsp;·&nbsp; Man treibt Philologie, weil man es muss.</em></sub>
 </p>
 
+<p align="center">
+  <sub><a href="https://leonieguo.github.io/"><strong>Personal Website</strong></a> &nbsp;·&nbsp; <a href="https://leonieguo.github.io/vyutpatti/">Vyutpatti</a> &nbsp;·&nbsp; <a href="mailto:xiajie.guo@studium.uni-hamburg.de">xiajie.guo@studium.uni-hamburg.de</a></sub>
+</p>
+
 <br />
 
 I am **Xiajie Guo**, an M.A. student in Indology and Tibetology at the *Abteilung für Kultur und Geschichte Indiens und Tibets*, **Universität Hamburg**, holding a B.A. from the Center for Chinese Ethnic Minorities and Frontier Studies, School of History at **Nanjing University**.
@@ -75,5 +79,5 @@ My research centers on close textual criticism and philology, with a primary foc
 <br />
 
 <p align="center">
-  <sub>Hamburg, Germany &nbsp;·&nbsp; <a href="mailto:xiajie.guo@studium.uni-hamburg.de">xiajie.guo@studium.uni-hamburg.de</a> &nbsp;·&nbsp; <a href="https://leonieguo.github.io/vyutpatti/">Vyutpatti</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO?tab=repositories">Repositories</a></sub>
+  <sub>Hamburg, Germany &nbsp;·&nbsp; <a href="https://leonieguo.github.io/">Website</a> &nbsp;·&nbsp; <a href="mailto:xiajie.guo@studium.uni-hamburg.de">xiajie.guo@studium.uni-hamburg.de</a> &nbsp;·&nbsp; <a href="https://leonieguo.github.io/vyutpatti/">Vyutpatti</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO?tab=repositories">Repositories</a></sub>
 </p>
