@@ -1,0 +1,11 @@
+# Secrets & credentials (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secret*
+
+# OS
+.DS_Store
