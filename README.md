@@ -74,44 +74,6 @@ I am **Xiajie Guo**, an M.A. student in Indology and Tibetology at the *Abteilun
   </sub>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img alt="" src="assets/divider-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/research-radar-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/research-radar-light.svg" />
-    <img alt="Research &amp; Digital Philology Activity Overview — 6-Axis Radar Profile" src="assets/research-radar-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub>
-    <a href="https://github.com/LeonieGUO/vyutpatti">vyutpatti</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti-tangut">vyutpatti-tangut</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti-tangut-ocr">vyutpatti-tangut-ocr</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/tangut-dhvani">tangut-dhvani</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/prakriya">prakriya</a>
-  </sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img alt="" src="assets/divider-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-timeline-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/activity-timeline-light.svg" />
-    <img alt="Live GitHub Contribution Activity Timeline" src="assets/activity-timeline-dark.svg" width="100%" />
-  </picture>
-</p>
-
 <br />
 
 <p align="center">
