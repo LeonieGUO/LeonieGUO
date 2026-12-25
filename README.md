@@ -42,8 +42,6 @@ I am **Xiajie Guo**, an M.A. student in Indology and Tibetology at the *Abteilun
       <ul>
         <li><strong>Classical Text Workflows</strong> — Multilingual philological reading, mixed-script OCR, auto-aligned tables &amp; PPT/PDF layout tooling</li>
         <li><strong>Interlinear Corpora &amp; Syntax</strong> — Token-aligned <em>Leipzig Glossing Rules</em> corpora, Universal Dependencies &amp; CHIMERA reconstructed Tangut phonology</li>
-        <li><strong>Editorial Conventions</strong> — <em>Hamburg Manual of Style for Tibetology (HMST 2026)</em> aligned transliteration &amp; citation tooling</li>
-        <li><strong>Knowledge Architecture</strong> — NotebookLM-style philological knowledge bases, Tangut IME/font conversion &amp; 2024 Khara-Khoto catalog</li>
       </ul>
     </td>
   </tr>
