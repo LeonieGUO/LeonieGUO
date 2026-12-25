@@ -1,0 +1,40 @@
+name: Update Contribution Activity Timeline
+
+on:
+  schedule:
+    # Daily at 00:30 UTC
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-timeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate Contribution Activity Timeline SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/update_activity_timeline.py
+
+      - name: Commit and push updated SVGs
+        run: |
+          if git diff --quiet assets/activity-timeline-dark.svg assets/activity-timeline-light.svg; then
+            echo "No changes to activity timeline SVGs."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-timeline-dark.svg assets/activity-timeline-light.svg
+          git commit -m "chore: refresh contribution activity timeline SVGs"
+          git push
