@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://leonieguo.github.io/"><strong>Personal Website</strong></a> &nbsp;·&nbsp; <a href="https://leonieguo.github.io/vyutpatti/">Vyutpatti</a> &nbsp;·&nbsp; <a href="mailto:xiajie.guo@studium.uni-hamburg.de">xiajie.guo@studium.uni-hamburg.de</a></sub>
+  <sub><a href="https://leonieguo.github.io/"><strong>Personal Website</strong></a> &nbsp;·&nbsp; <a href="https://leonieguo.github.io/vyutpatti/">Vyutpatti</a> &nbsp;·&nbsp; <a href="https://huggingface.co/XiajieGuo">Hugging Face</a> &nbsp;·&nbsp; <a href="mailto:xiajie.guo@studium.uni-hamburg.de">xiajie.guo@studium.uni-hamburg.de</a></sub>
 </p>
 
 <br />
@@ -60,20 +60,20 @@ I am **Xiajie Guo**, an M.A. student in Indology and Tibetology at the *Abteilun
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/vyutpatti-card-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/vyutpatti-card-light.svg" />
-      <img alt="Vyutpatti — Multilingual Philological Reading &amp; NotebookLM-Style Knowledge Base for Tangut Buddhist Studies and Linguistics" src="assets/vyutpatti-card-dark.svg" width="100%" />
+      <img alt="Vyutpatti — Open-Source Digital Philology Workbench for Tangut, Classical Tibetan &amp; Sanskrit" src="assets/vyutpatti-card-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <a href="https://leonieguo.github.io/vyutpatti/"><strong>Live Web App</strong></a> (Reader Demo Ma 2025 · Lexicon &amp; CHIMERA Pronunciation · Online IME · Font Converter V1.5.1 · Juyongguan Parallels · 2024 Catalog)<br />
-    <a href="https://github.com/LeonieGUO/vyutpatti">Repository</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25386035">DOI 10.5281/zenodo.25386035</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti/releases/tag/dict-data-v1">Dictionary Pack (dict-data-v1)</a> &nbsp;·&nbsp; Obsidian · Ivory · Sepia Themes
+    <a href="https://leonieguo.github.io/vyutpatti/"><strong>Live Web App</strong></a> (Lexicon, Buddhist Lexicon &amp; Verbinator · 7-Scholar Phonology &amp; Tangut-Dhvani Audio · Online IME · Font Converter V1.5.1 · Vertical Classics &amp; 9-Catalog Search · Reader Demo)<br />
+    <a href="https://github.com/LeonieGUO/vyutpatti">Repository</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25386035">DOI 10.5281/zenodo.25386035</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti-tangut">Vyutpatti-Tangut 4B</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti-tangut-ocr">OCR v3.0</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/tangut-dhvani">Tangut-Dhvani</a> &nbsp;·&nbsp; <a href="https://github.com/FlagRain/Tangut-dictionary">Tangut-dictionary</a> &nbsp;·&nbsp; <a href="https://huggingface.co/XiajieGuo">Hugging Face</a>
   </sub>
 </p>
 
 <br />
 
 <p align="center">
-  <sub>Hamburg, Germany &nbsp;·&nbsp; <a href="https://leonieguo.github.io/">Website</a> &nbsp;·&nbsp; <a href="mailto:xiajie.guo@studium.uni-hamburg.de">xiajie.guo@studium.uni-hamburg.de</a> &nbsp;·&nbsp; <a href="https://leonieguo.github.io/vyutpatti/">Vyutpatti</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO?tab=repositories">Repositories</a></sub>
+  <sub>Hamburg, Germany &nbsp;·&nbsp; <a href="https://leonieguo.github.io/">Website</a> &nbsp;·&nbsp; <a href="mailto:xiajie.guo@studium.uni-hamburg.de">xiajie.guo@studium.uni-hamburg.de</a> &nbsp;·&nbsp; <a href="https://leonieguo.github.io/vyutpatti/">Vyutpatti</a> &nbsp;·&nbsp; <a href="https://huggingface.co/XiajieGuo">Hugging Face</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO?tab=repositories">Repositories</a></sub>
 </p>
