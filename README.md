@@ -68,7 +68,7 @@ I am **Xiajie Guo**, an M.A. student in Indology and Tibetology at the *Abteilun
 <p align="center">
   <sub>
     <a href="https://leonieguo.github.io/vyutpatti/"><strong>Live Web App</strong></a> (Lexicon, Buddhist Lexicon &amp; Verbinator · 7-Scholar Phonology &amp; Tangut-Dhvani Audio · Online IME · Font Converter V1.5.1 · Vertical Classics &amp; 9-Catalog Search · Reader Demo)<br />
-    <a href="https://github.com/LeonieGUO/vyutpatti">Repository</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25386035">DOI 10.5281/zenodo.25386035</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti-tangut">Vyutpatti-Tangut 4B v2.0</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti-tangut-ocr">OCR v3.3 &amp; DocVLM-7B</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/tangut-dhvani">Tangut-Dhvani</a> &nbsp;·&nbsp; <a href="https://github.com/FlagRain/Tangut-dictionary">Tangut-dictionary</a> &nbsp;·&nbsp; <a href="https://huggingface.co/XiajieGuo">Hugging Face</a>
+    <a href="https://github.com/LeonieGUO/vyutpatti">Repository</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25386035">DOI 10.5281/zenodo.25386035</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti-tangut">Vyutpatti-Tangut 4B v2.0</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/vyutpatti-tangut-ocr">OCR v4.0 &amp; DocVLM-7B</a> &nbsp;·&nbsp; <a href="https://github.com/LeonieGUO/tangut-dhvani">Tangut-Dhvani</a> &nbsp;·&nbsp; <a href="https://github.com/FlagRain/Tangut-dictionary">Tangut-dictionary</a> &nbsp;·&nbsp; <a href="https://huggingface.co/XiajieGuo">Hugging Face</a>
   </sub>
 </p>
 
